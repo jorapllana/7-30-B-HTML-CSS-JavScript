@@ -1,0 +1,61 @@
+#ext{
+    color:green;
+}
+
+#r{
+    color:red;
+}
+
+#g{
+    color:green;
+}
+
+#b{
+    color:blue;
+}
+
+span{
+    font-size:28px;
+}
+
+h1{
+    margin: 20px 20px 0px 30px;
+    color:rebeccapurple;
+}
+
+
+#box{
+    color:white;
+    background-color:rgb(151, 119, 71);
+    border-radius:7px;
+    width:100px;
+    height:100px;
+    padding-top:30px;
+    padding-left:10px;
+    padding-right:10px;
+    text-align:center;
+}
+
+
+
+#layout{
+    color:white;
+    border:15px solid green;
+    width:300px;
+    height:200px;
+    margin:20px;
+    padding:20px;
+    text-align:center;
+}
+
+#rgb{
+    color:rgb(100,0,255);
+}
+
+#hex{
+    color:#004dad;
+}
+
+#name{
+    color:goldenrod;
+}
