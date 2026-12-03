@@ -1,0 +1,53 @@
+h1{
+    color:darkblue;
+    letter-spacing:20px;
+    word-spacing:20px;
+}
+
+p{
+    text-indent: 100px;;
+}
+
+h2{
+    text-decoration: overline;
+}
+
+h3{
+    text-decoration:line-through;
+}
+
+h4{
+    text-decoration:underline;
+}
+
+
+#italic{
+    font-style:italic;
+}
+
+#oblique{
+    font-style:oblique;
+}
+
+.myelement{
+    color:blue;
+}
+
+
+a:link{
+    color:red;
+}
+
+a:visited{
+    color:rgb(255, 94, 0);
+}
+
+a:hover{
+    color:hotpink;
+}
+
+
+
+a:active{
+    color:blue;
+}
