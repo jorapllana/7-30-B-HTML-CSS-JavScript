@@ -1,0 +1,48 @@
+div.gallery{
+    margin:5px;
+    border:2px solid rgb(66, 66, 66);
+    float:left;
+    width:180px;
+}
+
+div.gallery:hover{
+    border:3px solid blue;
+}
+
+div.gallery img{
+    width:100%;
+    height:auto;
+}
+
+div.desc{
+    text-align:center;
+    padding:15px;
+}
+
+.sprite{
+    background: url(../images/houses.png) no-repeat;
+}
+
+.engineers{
+    width:500px;
+    height:500px;
+    display:inline-block;
+    background-position: 0px 0px;
+}
+
+.shadows{
+    width:500px;
+    height:500px;
+    display:inline-block;
+    background-position:-500px -500px;
+}
+
+p[class*="ds"]{
+    background-color:blue;
+    color:white;
+    padding:15px;
+}
+
+div[id~="ds"]{
+    border:2px blue solid;
+}
